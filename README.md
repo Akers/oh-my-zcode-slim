@@ -21,7 +21,7 @@ ZCode 编排插件 —— 上游 [oh-my-opencode-slim](https://github.com/alvinu
 
 | 角色         | 职责                 | 工具边界     | 默认模型（slim-default）      |
 | ---------- | ------------------ | -------- | ----------------------- |
-| explorer   | 代码库快速侦察、并行搜索       | 只读 + Web | deepseek/deepseek-flash |
+| explorer   | 代码库快速侦察、并行搜索       | 只读 + Web | GLM-5.3-Flash           |
 | oracle     | 架构、疑难调试、评审顾问       | 只读       | GLM-5.4                 |
 | designer   | UI/UX 设计与实现        | 可写       | GLM-5.4                 |
 | fixer      | 有界规格的机械实现          | 可写       | GLM-5.3-Flash           |
