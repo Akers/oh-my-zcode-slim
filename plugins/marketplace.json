@@ -1,0 +1,18 @@
+{
+  "name": "dev-oh-my-zcode-e4ffd541",
+  "plugins": [
+    {
+      "name": "oh-my-zcode-slim",
+      "source": "./oh-my-zcode-slim",
+      "version": "0.1.0",
+      "description": "ZCode port of the oh-my-opencode-slim orchestration plugin: specialist subagent roster presets, /preset switching, and core orchestration skills.",
+      "displayName": "oh-my-zcode-slim",
+      "displayName_i18n": {
+        "zh-CN": "oh-my-zcode-slim（精简编排）"
+      },
+      "description_i18n": {
+        "zh-CN": "ZCode 版 oh-my-opencode-slim 编排插件：专家子代理预设（slim-default/minimal/economy）、/preset 切换与核心编排技能（reflect、step-back、deepwork、simplify、verification-planning 等）。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "hooks": {
+    "enabled": true,
+    "events": {
+      "PreToolUse": [
+        {
+          "matcher": "Write|Edit",
+          "hooks": [
+            {
+              "type": "process",
+              "command": "node",
+              "args": [
+                "D:\\projects\\oh-my-zcode\\.zcode\\skills\\comet\\scripts\\comet-hook-router.mjs",
+                "--platform",
+                "zcode",
+                "--project-root",
+                "D:\\projects\\oh-my-zcode"
+              ],
+              "timeoutMs": 60000
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "plugins": {
+    "dirs": [
+      "plugins/oh-my-zcode-slim"
+    ]
+  }
+}
