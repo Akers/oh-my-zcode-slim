@@ -19,16 +19,16 @@ ZCode 编排插件 —— 上游 [oh-my-opencode-slim](https://github.com/alvinu
 
 ## 名册
 
-| 角色         | 职责                 | 工具边界     | 默认模型（slim-default）      |
-| ---------- | ------------------ | -------- | ----------------------- |
-| explorer   | 代码库快速侦察、并行搜索       | 只读 + Web | GLM-5.3-Flash           |
-| oracle     | 架构、疑难调试、评审顾问       | 只读       | GLM-5.4                 |
-| designer   | UI/UX 设计与实现        | 可写       | GLM-5.4                 |
-| fixer      | 有界规格的机械实现          | 可写       | GLM-5.3-Flash           |
-| observer   | 图片/PDF/图表视觉分析      | 仅 Read   | GLM-5.3-Flash           |
-| council    | 多模型共识合成（无工具）       | 无工具      | GLM-5.4                 |
-| councillor | 议会独立席位             | 只读       | GLM-5.4                 |
-| librarian  | 外部文档与库调研（ZCode 扩展） | 只读 + Web | deepseek/deepseek-flash |
+| 角色         | 职责                 | 工具边界     | 默认模型（slim-default） |
+| ---------- | ------------------ | -------- | ------------------ |
+| explorer   | 代码库快速侦察、并行搜索       | 只读 + Web | GLM-5.3-Flash      |
+| oracle     | 架构、疑难调试、评审顾问       | 只读       | GLM-5.4            |
+| designer   | UI/UX 设计与实现        | 可写       | GLM-5.4            |
+| fixer      | 有界规格的机械实现          | 可写       | GLM-5.3-Flash      |
+| observer   | 图片/PDF/图表视觉分析      | 仅 Read   | GLM-5.3-Flash      |
+| council    | 多模型共识合成（无工具）       | 无工具      | GLM-5.4            |
+| councillor | 议会独立席位             | 只读       | GLM-5.4            |
+| librarian  | 外部文档与库调研（ZCode 扩展） | 只读 + Web | GLM-5.3-Flash      |
 
 ## 预设方案
 
