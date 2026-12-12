@@ -13,7 +13,7 @@ ZCode 编排插件 —— 上游 [oh-my-opencode-slim](https://github.com/alvinu
 
 在zcode的设置->插件处添加插件市场，选择仓库下的plugins目录加载成功后启用oh-my-zcode-slim插件
 
-![](C:/Users/akers/AppData/Roaming/marktext/images/2026-12-12-13-04-28-image.png)
+![](./docs/images/2026-12-12-13-04-28-image.png)
 
 点击插件后，进入插件详情菜单可在高级信息中找到插件安装目录，<安装目录>/presets 中即可找到各预设的配置文件。
 
